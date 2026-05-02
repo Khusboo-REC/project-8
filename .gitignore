@@ -1,0 +1,40 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+*.app
+lexer
+lexer.exe
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+tags
+
+# OS files
+.DS_Store
+Thumbs.db
+*.Zone.Identifier
+
+# Output files
+*.tok
+*.tokens
+
+# Backup files
+*~
+*.bak
+
+# Test output files
+output.txt
